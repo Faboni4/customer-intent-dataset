@@ -11,19 +11,7 @@ A multi-class **Intent Classification** dataset of e-commerce and customer suppo
 ---
 
 ## Annotation Preview
-![Label Studio Intent Preview](examples/Intent-Screenshot)
-
----
-
-## Intent Label Schema
-
-| Intent Label | Definition | Dataset Example |
-| :--- | :--- | :--- |
-| **`ORDER_STATUS`** | Inquiries regarding shipping progress, delivery timelines, or missing packages. 
-| **`TECH_ISSUE`** | Bug reports, app crashes, login/account errors, or system tracking discrepancies.
-| **`REFUND`** | Requests for money back, returns, or compensation for damaged goods.
-| **`PRODUCT_QUESTION`** | Pre-purchase questions about product specs, features, compatibility, or sizing.
-| **`OTHER`** | General compliments, store location inquiries, or messages outside core support categories.
+![Label Studio Intent Preview](examples/Intent-Screenshot.png)
 
 ---
 
